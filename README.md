@@ -223,3 +223,24 @@ browser and drops to about 100 KB, at the cost of the no-JS fallback and crawlab
 [**Zotero → Airtable sync**](docs/zotero-airtable-sync.md) — `sync-zotero-to-airtable.js` and
 `.github/workflows/sync.yml` keep the Airtable **Research** table populated from Zotero. That
 runs upstream of everything above and is documented separately.
+
+**Weekly research finder** — [`find-research.yml`](.github/workflows/find-research.yml) runs
+`scripts/find-research.js` every Monday at 06:40 UTC. Claude searches the web for AIxBio items
+published in the last 10 days that aren't already in `data/library.json` (Claude Sonnet 5.5 by
+default; override with the `FIND_MODEL` env var), then:
+
+- commits a reading list to `research-finds/YYYY-MM-DD.md` (plus a `.json` twin),
+- opens a GitHub issue labelled `research-finds` with the same list, so it reaches your inbox.
+
+It **never writes to Zotero or Airtable**. Add the items you want to Zotero yourself and the sync
+above does the rest. Past reports double as memory: anything suggested once (added or not) is
+never suggested again, so you can skip items freely. Candidates whose link 404s or whose domain
+doesn't resolve are dropped as likely invented; links that block bots (403) are kept with a warning.
+
+Needs the `ANTHROPIC_API_KEY` secret (the same one Suggest tags uses). A run costs roughly
+$0.50–2 in API usage; the exact figure is printed at the bottom of each report. Run it by hand from
+**Actions → Find new research → Run workflow**, or locally:
+
+```bash
+$env:ANTHROPIC_API_KEY="sk-ant-..."; node scripts/find-research.js --days 14
+```
