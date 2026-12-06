@@ -12,7 +12,8 @@
     "serve": "node scripts/serve.js",
     "fetch": "node scripts/fetch-airtable.js",
     "suggest-tags": "node scripts/suggest-tags.js",
-    "apply-tags": "node scripts/apply-tags.js"
+    "apply-tags": "node scripts/apply-tags.js",
+    "find-research": "node scripts/find-research.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.70.0"

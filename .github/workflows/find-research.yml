@@ -1,0 +1,118 @@
+name: Find new research
+
+# Weekly scout for new AIxBio items that aren't in the library yet.
+#
+# Produces a reading list ONLY. Nothing is written to Zotero or Airtable: you
+# add the items you want to Zotero yourself, and the existing sync carries them
+# to the site.
+#
+# Each run:
+#   1. runs scripts/find-research.js (Claude + web search),
+#   2. commits research-finds/YYYY-MM-DD.{md,json} to main — the JSON is also the
+#      memory that stops an item you skipped being re-suggested next week,
+#   3. opens a GitHub issue with the list, so it lands in your notifications.
+#
+# Committing to main does not redeploy the site: research-finds/ is not part of
+# the build, and a GITHUB_TOKEN push doesn't trigger deploy-pages.yml anyway.
+
+on:
+  schedule:
+    # Mondays 06:40 UTC. Off the hour on purpose: GitHub delays scheduled runs
+    # that pile up on the hour mark.
+    - cron: '40 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Lookback window in days'
+        type: choice
+        required: true
+        default: '10'
+        options:
+          - '7'
+          - '10'
+          - '14'
+          - '30'
+      open_issue:
+        description: 'Open a GitHub issue with the results'
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: find-research
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Inputs go through env rather than ${{ }} interpolation into the script,
+      # so a crafted input can't execute as shell source. A scheduled run has no
+      # inputs, hence the fallback.
+      - name: Search for new research
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INPUT_DAYS: ${{ inputs.days || '10' }}
+        run: |
+          set -euo pipefail
+          case "$INPUT_DAYS" in
+            ''|*[!0-9]*) echo "::error::days must be a whole number, got '$INPUT_DAYS'"; exit 1 ;;
+          esac
+          node scripts/find-research.js --days "$INPUT_DAYS"
+
+      - name: Commit the report
+        id: commit
+        run: |
+          set -euo pipefail
+          REPORT=$(ls -1 research-finds/*.md | sort | tail -n 1)
+          echo "report=$REPORT" >> "$GITHUB_OUTPUT"
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research-finds/
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git commit -m "Research finds: $(basename "$REPORT" .md)"
+          # Another workflow (the daily Airtable fetch) may have pushed while we
+          # were searching. The report touches no shared files, so a rebase is safe.
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin HEAD:"$GITHUB_REF_NAME"
+
+      - name: Write the job summary
+        run: cat "${{ steps.commit.outputs.report }}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open an issue
+        if: github.event_name == 'schedule' || inputs.open_issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPORT: ${{ steps.commit.outputs.report }}
+        run: |
+          set -euo pipefail
+          DATE=$(basename "$REPORT" .md)
+          COUNT=$(node -e "console.log(require('./research-finds/$DATE.json').candidates.length)")
+          gh label create research-finds --color 1D76DB \
+            --description "Weekly new-research reading list" 2>/dev/null || true
+          gh issue create \
+            --title "New research to review: $DATE ($COUNT candidates)" \
+            --label research-finds \
+            --body-file "$REPORT"
