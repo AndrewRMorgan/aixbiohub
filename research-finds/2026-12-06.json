@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-12-06T19:35:56.110Z",
+  "model": "claude-sonnet-5-5",
+  "window": {
+    "since": "2026-11-06",
+    "until": "2026-12-06"
+  },
+  "libraryCount": 294,
+  "usage": {
+    "input": 4975,
+    "output": 20037,
+    "cacheRead": 1599559,
+    "cacheWrite": 72983,
+    "searches": 30,
+    "fetches": 20,
+    "estimatedCostUSD": 0.8527
+  },
+  "candidates": [
+    {
+      "title": "A defence-in-depth strategy for securing AI-driven biological sequence design",
+      "url": "https://www.nature.com/articles/s41467-026-78758-5",
+      "doi": "10.1038/s41467-026-78758-5",
+      "authors": "Maximilian Sprang; Alan Murphy; Katharina Ladewig; Gigi Kwik Grönvall; Yasha Ektefaie; Johannes Mayer; and others (attendees of the Wübben Sandpit conference; led from University Medical Center Mainz)",
+      "source": "Nature Communications 17, article 11450",
+      "publicationDate": "2026-11-19",
+      "type": "Journal article",
+      "summary": "It sets out layered safeguards across training-data governance, model-level controls (tiered access, lifecycle risk assessment) and nucleic acid synthesis screening, with attention to Europe. It argues that sequence-similarity screening is increasingly challenged by AI-designed variants and that synthesis screening should be mandatory. Date is from a secondary aggregator record and a news summary; the Nature page itself could not be opened.",
+      "whyRelevant": "It is a peer-reviewed mitigation framework for biological design models, data governance and synthesis screening.",
+      "relevance": "high",
+      "suggestedTags": [
+        "Mitigations",
+        "Nucleic acid synthesis screening",
+        "Data governance",
+        "Biological Tools"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "We're Failing to Evaluate How Biologists Could Misuse AI",
+      "url": "https://ai-frontiers.org/articles/were-failing-to-evaluate-how-biologists-could-misuse-ai",
+      "doi": "",
+      "authors": "Sumnima Singh",
+      "source": "AI Frontiers",
+      "publicationDate": "2026-11-12",
+      "type": "Magazine article",
+      "summary": "The piece argues that most AI-biorisk studies measure uplift for novices. It says little is known about uplift for experts, who could be far more dangerous. It reviews what existing evaluations actually measure, including a 2026 evaluation of Claude Mythos Preview that found modest uplift in intermediate steps.",
+      "whyRelevant": "It is a critique of current uplift and evaluation design.",
+      "relevance": "high",
+      "suggestedTags": [
+        "Evaluations",
+        "Risk assessments",
+        "Threat Assessment",
+        "Capabilities"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "US's Evolving Approach to Nucleic Acid Synthesis Screening",
+      "url": "https://www.orfonline.org/expert-speak/us-s-evolving-approach-to-nucleic-acid-synthesis-screening",
+      "doi": "",
+      "authors": "",
+      "source": "Observer Research Foundation (Expert Speak, Health Express)",
+      "publicationDate": "2026-12-04",
+      "type": "Webpage",
+      "summary": "It reviews the shift from voluntary industry screening to a government-led framework under the November 2026 U.S. policy. It notes that AI-designed sequences may evade existing screening tools, and that effectiveness depends on implementation, coverage gaps and tools keeping pace with AI.",
+      "whyRelevant": "It is synthesis-screening policy analysis with an explicit AI-evasion angle, from a non-U.S. (Global South) think tank.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Nucleic acid synthesis screening",
+        "Policy",
+        "United States",
+        "Global South"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "AI biosecurity: What can we do?",
+      "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
+      "doi": "",
+      "authors": "Noah Smith; Ramez Naam",
+      "source": "Noahpinion (Substack); also republished by Asia Times as 'How to avert an AI bioweapon catastrophe' (https://asiatimes.com/2026/12/how-to-avert-an-ai-bioweapon-catastrophe/)",
+      "publicationDate": "2026-12-04",
+      "type": "Blog post",
+      "summary": "It argues that vaccines alone will not defend against AI-generated viral variants. It proposes using AI to monitor biology labs and their orders, run jointly by the U.S. government and AI labs.",
+      "whyRelevant": "It is high-reach public commentary on AI-enabled catastrophic bio risk and defences. It is an opinion piece with an advocacy stance.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Mitigations",
+        "Policy"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "Strengthening the Biological Weapons Convention to address the biothreat spectrum",
+      "url": "https://unidir.org/strengthening-the-biological-weapons-convention-to-address-the-biothreat-spectrum/",
+      "doi": "",
+      "authors": "Mariami Khotcholava",
+      "source": "UNIDIR",
+      "publicationDate": "2026-11-25",
+      "type": "Webpage",
+      "summary": "It argues that biological threats now span AI-enabled risks, agriculture and materiel, so BWC strengthening measures must cover the whole range. It was written around the BWC Working Group's session.",
+      "whyRelevant": "It is international-governance commentary on AI-enabled risk within the BWC. AI is one of several themes, hence medium.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "International governance",
+        "Policy"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "Enhancing Border Biosecurity in the Age of AI-Enabled Biology",
+      "url": "https://www.homelandsecuritynewswire.com/dr20261124-enhancing-border-biosecurity-in-the-age-of-aienabled-biology",
+      "doi": "",
+      "authors": "",
+      "source": "Homeland Security Newswire (likely a repost, original source not identified)",
+      "publicationDate": "2026-11-24",
+      "type": "Webpage",
+      "summary": "U.S. border agents can seize suspect biological material but lack standard protocols to identify it. The piece argues that AI-designed biological tools and decentralised DNA synthesis make this chance-based approach a growing vulnerability.",
+      "whyRelevant": "It covers the AI-enabled biological design threat and interdiction and detection policy. The editor should trace the original publisher and swap in that URL if there is one.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Threat Assessment",
+        "Policy",
+        "United States"
+      ],
+      "linkCheck": "unreachable (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
+    },
+    {
+      "title": "Artificial Intelligence Is Changing Biology. What Does That Mean for Biological Risk?",
+      "url": "https://ldkerr1964.substack.com/p/artificial-intelligence-is-changing",
+      "doi": "",
+      "authors": "Larry Kerr",
+      "source": "Science, Samples, Sequences & Security (Substack)",
+      "publicationDate": "2026-11-23",
+      "type": "Blog post",
+      "summary": "He reviews what existing evaluations show about AI uplift for individuals and non-state actors, including lone actors and Aum Shinrikyo. He separates what has been measured from what has not, and responds to a recent SecureBio essay. The author is a former ODNI and White House homeland/national security staffer by his own account.",
+      "whyRelevant": "It is a serious threat-assessment critique of AI-uplift claims. The outlet is an individual Substack, so the editor may want to judge credibility.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Threat Assessment",
+        "Evaluations",
+        "Non-state actors"
+      ],
+      "linkCheck": "blocked (403)"
+    },
+    {
+      "title": "What a New Biosecurity Policy Can Teach Us About Overseeing Frontier AI",
+      "url": "https://www.csis.org/analysis/what-new-biosecurity-policy-can-teach-us-about-overseeing-frontier-ai",
+      "doi": "",
+      "authors": "Melissa Hopkins",
+      "source": "CSIS",
+      "publicationDate": "2026-11",
+      "type": "Webpage",
+      "summary": "It traces the U.S. nucleic acid synthesis screening policy's move from self-attestation to dual (two-layer) verification. It draws lessons for third-party verification of frontier AI companies, such as holding the verifiers to a standard. Date is approximately 2026-11-17; the exact day is unconfirmed.",
+      "whyRelevant": "It links biosecurity governance (synthesis screening) to AI oversight design.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Policy",
+        "Nucleic acid synthesis screening",
+        "United States"
+      ],
+      "linkCheck": "ok"
+    }
+  ],
+  "dropped": [],
+  "searchNotes": "Partial sweep: the search tool hit a usage limit, so arXiv and bioRxiv for Nov–Dec postings, lab blogs (Anthropic, OpenAI, DeepMind), the Bulletin, TIME and UK AISI/CAISI pages were not checked. Searched general AIxBio terms, synthesis screening, protein design, uplift and evaluations, BWC and UNIDIR, CAISI/AISI, lab system cards, and Bulletin/RAND/Epoch/TIME/Nature coverage. Borderline items left for the editor (both on the White House National Policy for Nucleic Acid Synthesis Screening, NSTM-6; pages not opened, AI angle unverified): Science news 'To deter bioterrorism, U.S. imposes new rules on ordering synthetic DNA' by Phie Jacobs, 2026-11-09 (https://www.science.org/content/article/deter-bioterrorism-u-s-imposes-new-rules-ordering-synthetic-dna); NTI Risky Business 'New U.S. DNA screening policy covers federal grantees. What about everyone else?' by Jake Jordan, 2026-11-12 (https://www.nti.org/risky-business/new-u-s-dna-screening-policy-covers-federal-grantees-what-about-everyone-else/). Excluded: White House NSTM-6 (released 2026-11-05, one day before window; Daily Caller 2026-11-06 is news about it); CRS 'Artificial Intelligence and Biosecurity Issues' IF13269 (v5 dated 2026-11-16, first published earlier); UK £100M AI biosecurity lab (announced late October; Panda Security 2026-11-11 is secondary coverage); Frontiers in Microbiology protein-design/biosecurity article (2026-04) and Frontiers in Bioengineering synthesis-screening review (2026-07); EU Parliament 'AI-enabled biological design' brief (September 2026); DRYLAB-Bench (arXiv 2610, October ID); arXiv 2611.12434 'Frontier AI Safety and Governance 2026' (general AI safety, minor biosecurity section); arXiv 2611.37991 (appears to be about chemical-compound screening, unverified); bioRxiv protein language model papers (no biosecurity framing)."
+}
