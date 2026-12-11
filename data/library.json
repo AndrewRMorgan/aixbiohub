@@ -1649,6 +1649,22 @@
       "year": "2023"
     },
     {
+      "abstract": "The use of artificial intelligence (AI) in the life sciences has led to beneficial innovation but also significant biosecurity risks. To address this, the authors introduce an “if-then” policy framework for AI-enabled biological tools. They explore hazardous tools’ capabilities and their risk thresholds, mapping these capabilities to associated policy responses, including actions that can help policymakers prepare for advances in AI capabilities.",
+      "creators": "Allison Berke; Ian Haydon; Tyler Hoard; Elizabeth Cameron; Barbara Del Castello; Jeffrey Lee",
+      "date": "2026-12-08",
+      "doi": "",
+      "id": "recGKGoP7XN0Ztjhc",
+      "institution": "",
+      "institutions": [],
+      "publication": "",
+      "publicationDate": "2026-12-08",
+      "tags": [],
+      "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy",
+      "type": "Report",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
+      "year": "2026"
+    },
+    {
       "abstract": "WORKSTREAM AI-Biosafety Workstream DOWNLOAD The rapid advancement of frontier AI presents transformative opportunities in the biological domain. For example, frontier AI systems may accelerate the discovery of new medical treatments, optimize biomanufacturing processes, or facilitate the development of novel biocatalysts. However, given that frontier AI capabilities are often dual-use, they may also heighten risks from […]",
       "creators": "Frontier Model Forum",
       "date": "2025-05-12",
