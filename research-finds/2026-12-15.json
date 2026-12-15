@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-15T02:36:02.242Z",
+  "model": "claude-sonnet-5-5",
+  "window": {
+    "since": "2026-12-05",
+    "until": "2026-12-15"
+  },
+  "libraryCount": 295,
+  "usage": {
+    "input": 3316,
+    "output": 8220,
+    "cacheRead": 626805,
+    "cacheWrite": 55690,
+    "searches": 30,
+    "fetches": 10,
+    "estimatedCostUSD": 0.5907
+  },
+  "candidates": [
+    {
+      "title": "Risk Index Observatory (RIO) for AI Biological Tools",
+      "url": "https://www.rand.org/randeurope/research/projects/2026/risk-index-observatory-for-ai-biological-tools.html",
+      "doi": "",
+      "authors": "",
+      "source": "RAND Europe",
+      "publicationDate": "2026-12-14",
+      "type": "Webpage",
+      "summary": "RIO is a periodically updated, automation-assisted platform for assessing misuse capabilities of AI biological tools. It extends the earlier RAND/CLTR Global Risk Index, which rated 57 tools and flagged 13 as \"Red\". It offers public dashboards and gated detail for government audiences, with expert-backed crowdsourcing to track new tools. It also includes a \"misuse risk calculator\" so developers can self-assess and be pointed to voluntary safeguards.",
+      "whyRelevant": "It is a continuing, early-warning approach to risk assessment of biological design tools, and it follows directly from the \"Global Risk Index for AI-enabled Biological Tools\" already in the library.",
+      "relevance": "high",
+      "suggestedTags": [
+        "Risk assessments",
+        "Biological Tools",
+        "Evaluations",
+        "Capabilities"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "Biosecurity Requires Verified and Equitable Access To AI-Enabled Biology",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7675801",
+      "doi": "",
+      "authors": "Sharon Malonza; Moritz S. Hanke; Ayelet Berman; Yensi Flores Bueso; Sandra Matinyi; Cassidy Nelson",
+      "source": "SSRN",
+      "publicationDate": "2026-12",
+      "type": "Preprint",
+      "summary": "The paper argues that managed cloud access to biological AI models relies on user verification built around institutional signals and Western academic norms. That risks excluding researchers in low- and middle-income countries. It says this would weaken global defensive research capacity and push people toward unmonitored models with no safeguards. It proposes three principles for equitable verification: competence over credentials, infrastructure-aware design, and distributed governance. It extends the same logic to tiered Biosecurity Data Levels for pathogen data.",
+      "whyRelevant": "It is governance analysis of managed access to biological AI models with a Global South angle, and it complements \"A Framework for Managed Access to Biological AI Tools\" and \"Securing Dual-Use Pathogen Data of Concern\". The SSRN page could not be opened; the date (about 2026-12-14) comes from the Legal Theory Blog post announcing it and should be verified on SSRN before adding.",
+      "relevance": "high",
+      "suggestedTags": [
+        "Global South",
+        "Policy",
+        "Biological Tools",
+        "Data governance"
+      ],
+      "linkCheck": "blocked (403)"
+    }
+  ],
+  "dropped": [],
+  "searchNotes": "Search budget ran out partway; the last two batches (Bulletin, CSR, AIxBio briefing, agents and cloud labs, news) failed, so think-tank and commentary coverage is thin and a rerun is worthwhile. Searched AI biosecurity, LLM uplift and evaluations, protein design and synthesis screening, biological AI governance, the BWC, CAISI and AISI, frontier-lab safeguards, and arXiv/bioRxiv benchmarks. Excluded as outside the window: Frontiers articles (June-October 2026) and arXiv items with 2605-2611 IDs (ABC-Bench, BioTIER, Threshold Harmonization, BioSecBench and others). Excluded as already in library or suggested: RAND RRA5277 on risk thresholds, RAND defense-in-depth strategy and the Managing Risks, Preserving Progress presentation, Pannu's upstream risk-benefit reviews, Esvelt et al., and the Guterres BWC warning. Excluded as not research items: BWC Working Group wire news (Geneva, Dec 7-14), the VERTIC event announcement, and the Euronews story on RIO (cite RAND's page instead). A UNIDIR, VERTIC or BWC working paper from the session would be preferable if BWC coverage is wanted. arXiv 2612.13310 was in the window but has no biosecurity angle. The SSRN item's date is unconfirmed."
+}
