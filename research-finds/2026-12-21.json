@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-21T16:07:45.954Z",
+  "model": "claude-sonnet-5-5",
+  "window": {
+    "since": "2026-12-11",
+    "until": "2026-12-21"
+  },
+  "libraryCount": 295,
+  "usage": {
+    "input": 2968,
+    "output": 10674,
+    "cacheRead": 838525,
+    "cacheWrite": 58028,
+    "searches": 30,
+    "fetches": 20,
+    "estimatedCostUSD": 0.6416
+  },
+  "candidates": [
+    {
+      "title": "AI Tools Can Lighten the Load of BWC Diplomacy",
+      "url": "https://www.nti.org/news/ai-tools-can-lighten-the-load-of-bwc-diplomacy/",
+      "doi": "",
+      "authors": "",
+      "source": "Nuclear Threat Initiative (NTI)",
+      "publicationDate": "2026-12-15",
+      "type": "Webpage",
+      "summary": "NTI and OpenAI demonstrated an early prototype that helps diplomats follow Biological Weapons Convention (BWC) negotiations. It tracks changes to draft text, answers questions with links to the source page, tailors answers to the user's role, and uses only public documents. OpenAI staff built it in 36 hours after NTI surveyed delegates. It was shown at a side event during the BWC strengthening talks, and who would host such tools is still open. The date (about 15 Dec) comes from a secondary report (AI Brief); the NTI page itself could not be opened, so the date and wording need checking.",
+      "whyRelevant": "Covers AI applied to international biological-weapons governance (BWC), though as a diplomacy aid rather than a risk analysis. Borderline, since it is partly a prototype demo; the editor should decide.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "International governance",
+        "AI agents"
+      ],
+      "linkCheck": "blocked (403)"
+    },
+    {
+      "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
+      "url": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+      "doi": "",
+      "authors": "Jennifer Hlad",
+      "source": "Defense One",
+      "publicationDate": "2026-12-14",
+      "type": "Newspaper article",
+      "summary": "US Indo-Pacific Command and the State of Hawaii are piloting AI to detect biological threats earlier. The story also carries Adm. Paparo's statement that the intelligence record on China's pursuit of bioweapons is \"really quite clear\". Only the headline and summary were read, not the full text, so details such as the tools used are unverified. Local outlets reported the pilot on 2026-12-12 (Honolulu Star-Advertiser).",
+      "whyRelevant": "Covers AI-enabled biodefence and health security in a US government setting, which complements the library's defensive-use material. It is news rather than research, so it is weaker than most library items.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Health security",
+        "United States"
+      ],
+      "linkCheck": "ok"
+    }
+  ],
+  "dropped": [],
+  "searchNotes": "Search and fetch quota ran out partway through, so coverage is thin and a rerun is worth doing. About 40 queries and a handful of fetches covered AI biosecurity generally, LLM evaluations and uplift, protein design and synthesis screening, biological AI governance, the BWC, AISI/CAISI, frontier-lab system cards, open-weight models, agents and cloud labs, the Bulletin of the Atomic Scientists and Frontiers journals. Queries not run: Bulletin, TIME and Science commentary for December; bioRxiv and arXiv December sweeps; frontier lab blogs; think-tank sites such as CSIS, CSET, FAS, Johns Hopkins and IFP. Excluded as already suggested in earlier weeks: Risk Index Observatory (RIO) including the Euronews story of 2026-12-14; the Guterres BWC warning; \"Biosecurity Requires Verified and Equitable Access To AI-Enabled Biology\"; RAND's \"AI and Biosecurity: Managing Risks, Preserving Progress\". Already in the library: the RAND defense-in-depth report. Published before the window: the CNTR Monitor chapter \"AI in the Lab: From Biological Design to Biological Access Control\" by Kadri Reis (probably October, date unconfirmed); Frontiers in Microbiology \"From capability uplift to capability governance\" (Berger), August 2026; arXiv items with 2605-2611 IDs (ABC-Bench, BioTIER, DRYLAB-Bench and others); the Asia Times piece \"How to avert an AI bioweapon catastrophe\" (about 6 December). Out of scope: arXiv 2612.x papers seen (genome language model robustness, antibody benchmarking, malware) had no clear biosecurity angle, though they could not be opened to check; BWC Working Group wire news was event coverage, not research."
+}
