@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-28T17:13:14.661Z",
+  "model": "claude-sonnet-5-5",
+  "window": {
+    "since": "2026-12-18",
+    "until": "2026-12-28"
+  },
+  "libraryCount": 295,
+  "usage": {
+    "input": 3135,
+    "output": 6981,
+    "cacheRead": 319324,
+    "cacheWrite": 52942,
+    "searches": 30,
+    "fetches": 3,
+    "estimatedCostUSD": 0.5404
+  },
+  "candidates": [
+    {
+      "title": "AI-Guided Bacteriophage Design and the Widening Gap Between Generative Capability and Biosecurity Governance",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915879",
+      "doi": "",
+      "authors": "",
+      "source": "",
+      "publicationDate": "2026-12-27",
+      "type": "Journal article",
+      "summary": "A perspective on the King et al. work that used the Evo 1 and Evo 2 genome language models to design bacteriophages. It identifies five biosecurity gaps and rates each gap's probability, severity and evidence base. The gaps include dual-use capability, loss of monitorability after open release of weights, and a governance gap. Publication date is unconfirmed (roughly 2026-12-27, based on a search index showing '1 day ago'); authors, journal and DOI were not captured.",
+      "whyRelevant": "A governance critique of genome language models and of safeguards on open-weight biological models. It is commentary on a paper the library already holds ('Generative design of bacteriophages with genome language models'), not a new study.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "Biological Tools",
+        "Dual-use research",
+        "Open-weight LLMs",
+        "Policy"
+      ],
+      "linkCheck": "ok"
+    },
+    {
+      "title": "Biological Weapons Convention and the Challenge of Emerging Technologies",
+      "url": "https://idsa.in/publisher/issuebrief/biological-weapons-convention-and-the-challenge-of-emerging-technologies",
+      "doi": "",
+      "authors": "",
+      "source": "Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), India",
+      "publicationDate": "2026-12-24",
+      "type": "Report",
+      "summary": "The brief argues that AI and biotechnology developments, such as the Evo 2 phage genome design and open-weight LLM uplift, create new challenges for the BWC. It follows the end of the Working Group process and looks ahead to the 2027 Review Conference. It recommends integrated multilateral approaches and a science-and-technology review mechanism. It also recommends harmonised DNA synthesis screening that covers AI-designed sequences, and it cites Anthropic's threat report, the new US synthesis-screening policy and the EBRC guidebook. Publication date is unconfirmed (about 2026-12-24, based on a retrieval timestamp and a search index showing '4 days ago'); no byline was captured.",
+      "whyRelevant": "International-governance analysis (BWC) of AI-enabled biological risk, with a South Asian perspective that is rare in the library.",
+      "relevance": "medium",
+      "suggestedTags": [
+        "International governance",
+        "Policy",
+        "Nucleic acid synthesis screening",
+        "Open-weight LLMs"
+      ],
+      "linkCheck": "unreachable (UND_ERR_CONNECT_TIMEOUT)"
+    }
+  ],
+  "dropped": [],
+  "searchNotes": "The search tool hit its usage limit partway through, so the sweep is incomplete and the second round of queries was not run (CSR 'AIxBio Wrapped' year-end review, arXiv 2612.x sweep, Stephen Turner and GCBR roundups, UK AISI, Health Security, Applied Biosafety, Nature and Science news). The PMC item could not be re-fetched to confirm its date. Neither candidate has a confirmed publication date; the editor should verify both. Topics searched: AI biosecurity generally, uplift, evaluations and benchmarks; protein design and synthesis screening; frontier lab system cards (OpenAI, Anthropic, DeepMind); jailbreaks and unlearning; genome language models; open-weight models; BWC; CSET, NTI, CAISI; EU AI Act; TIME and Bulletin of the Atomic Scientists; SSRN and bioRxiv; RAND workshop proceedings. Excluded: 'AI biosecurity benchmarks and real-world risk' (Frontiers in Microbiology, 2026-12-22, Turner), already in library; SecureBio 'Benchmark Trends' (2026-12-18), matches library's 'Trends in Biology' dashboard item; SecureBio's review of Anthropic's August risk report and 'Small Open-Weight Models Can Outscore PhD Virologists…', apparently about 2026-12-14/15, just before the window (worth a look if later); earlier Frontiers papers ('From capability uplift to capability governance' 2026-08-14, 'Protein design, generative AI and biological security' 2026-04-01, and others in hub GitHub issue #23), all predate the window; CSR '2025 AIxBio Wrapped' (2025-12-22), a year old; items already in library or suggested earlier (RAND 'AI and Biosecurity' webinar, Noah Smith piece, CSIS item on a new biosecurity policy, UNIDIR BWC paper); EBRC international screening guidebook and White House synthesis-screening policy, both November 2026, before the window."
+}
